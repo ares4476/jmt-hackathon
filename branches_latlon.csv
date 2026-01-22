@@ -1,0 +1,41 @@
+ShopID,BranchID,BranchName,BranchLocation,Latitude,Longitude,Status
+209,1,"สุกี้ตี๋น้อย The Jas รามคำแหง","https://maps.app.goo.gl/oHg9DzipshLrFB3m7",13.7896094,100.6929554,Success
+209,2,"สุกี้ตี๋น้อย มีนบุรี - สุวินทวงศ์","https://maps.app.goo.gl/QtRSJcZhRYF1Ydn17",13.8149879,100.717093,Success
+209,3,"สุกี้ตี๋น้อย รามอินทรา 23","https://maps.app.goo.gl/ohx43b9MhVU12his5",13.8629086,100.6158437,Success
+209,4,"สุกี้ตี๋น้อย มาบุญครอง (MBK Center)","https://maps.app.goo.gl/4hdmBMaTAp76bhFR8",13.7443328,100.5276788,Success
+209,5,"สุกี้ตี๋น้อย สวนเพลินมาร์เก็ต พระราม 4","https://maps.app.goo.gl/KHHPf4vv4jxuomGMA",13.7167659,100.5687661,Success
+209,6,"สุกี้ตี๋น้อย I'm Park จุฬา","https://maps.app.goo.gl/zSFzdGejZzuaB7oo7",13.7399427,100.5226126,Success
+209,7,"สุกี้ตี๋น้อย พหลโยธิน 19","https://maps.app.goo.gl/R4Fqocbsewqjb2Wu6",13.8207845,100.5615139,Success
+209,8,"สุกี้ตี๋น้อย พหลโยธิน-วัชรพล","https://maps.app.goo.gl/1bptX8gwWdajNEsZ8",13.8752771,100.64709,Success
+209,9,"สุกี้ตี๋น้อย รัชดา18","https://maps.app.goo.gl/SiJdhRBykogQwReY8",13.7844757,100.5763541,Success
+209,10,"สุกี้ตี๋น้อย เดอะสตรีท รัชดา ชั้น 4","https://maps.app.goo.gl/5R3qTnQ7A6yKFToj6",13.770517,100.5697033,Success
+209,11,"สุกี้ตี๋น้อย เลียบทางด่วน1","https://maps.app.goo.gl/94GSiwYwiBKXfoZq6",13.8072446,100.6135871,Success
+209,12,"สุกี้ตี๋น้อย บาร์บีคิว เลียบด่วน2","https://maps.app.goo.gl/CXXNN9qbRBGHJ3cu7",13.8096111,100.6153775,Success
+209,13,"สุกี้ตี๋น้อย แจส กรีน คู้บอน (The Jas Green Khubon)","https://maps.app.goo.gl/6rVVN8AcKBZy85Tm7",13.8563852,100.6784189,Success
+209,14,"สุกี้ตี๋น้อย เกษตร-นวมินทร์","https://maps.app.goo.gl/y8bA7DdhwHhXTLZY7",13.8421003,100.5918922,Success
+209,15,"สุกี้ตี๋น้อย บ้านบางเขน","https://maps.app.goo.gl/NKL3tpFxT8tM2duG9",13.8632061,100.5856554,Success
+209,16,"สุกี้ตี๋น้อย ตะวันนา2 บางกะปิ","https://maps.app.goo.gl/hWJwHUeTGuiM4KZn6",13.7689773,100.6366575,Success
+209,17,"สุกี้ตี๋น้อย JC Mall นวมินทร์","https://maps.app.goo.gl/GRnK4z2ndfJeMm8eA",13.8124686,100.6491956,Success
+209,18,"สุกี้ตี๋น้อย สาขา The Alley รามอินทรา กม.9","https://maps.app.goo.gl/yLCwFNtkevEejW8p8",13.8327342,100.6671186,Success
+209,19,"สุกี้ตี๋น้อย ลาดกระบัง 24/1","https://maps.app.goo.gl/oZGSEBoKh2jP1QkXA",13.7220262,100.730435,Success
+209,20,"สุกี้ตี๋น้อย​ เจ้าคุณ​วิลล่า","https://maps.app.goo.gl/xsZsnPqKrHvnD53Q6",13.7543598,100.7652173,Success
+209,21,"สุกี้ตี๋น้อย แจส กรีน วิลเลจ ประเวศ (Jas Green Village Prawet)","https://maps.app.goo.gl/JRBrHqNiJcLorSZ66",13.6970241,100.7006493,Success
+209,22,"สุกี้ตี๋น้อย Jas Urban ศรีนครินทร์","https://maps.app.goo.gl/ku8hun8i7ZfZaN5w6",13.635572,100.6295068,Success
+209,23,"สุกี้ตี๋น้อย ศรีนครินทร์ มาร์เก็ต","https://maps.app.goo.gl/6rgfSYiDEEfUncWJ9",13.6891422,100.6439012,Success
+209,24,"สุกี้ตี๋น้อย ศรีนครินทร์-สมุทรปราการ","https://maps.app.goo.gl/Bcae9Pib9s6uP9oq6",13.6142279,100.6182472,Success
+209,25,"สุกี้ตี๋น้อย Rainforest กิ่งแก้ว","https://maps.app.goo.gl/rk6xTsqPDLbUp4oS7",13.6593698,100.7141895,Success
+209,26,"สุกี้ตี๋น้อย บางนา มาร์เก็ต​","https://maps.app.goo.gl/72XJDMSnMQYb6Phg9",13.6334197,100.7079391,Success
+209,27,"สุกี้ตี๋น้อย SUSCO พุทธบูชา","https://maps.app.goo.gl/crTFvBm3iKJNo95D8",13.6513451,100.4864185,Success
+209,28,"สุกี้ตี๋น้อย ศิลามาร์เก็ต (สุขสวัสดิ์)","https://maps.app.goo.gl/VzTb8QRS9rAihLbq8",13.6823687,100.4887314,Success
+209,29,"สุกี้ตี๋น้อย ตลาดไทยสมบูรณ์ (พระประแดง)​","https://maps.app.goo.gl/4sZW847jM4hzcpYN6",13.6542199,100.5173042,Success
+209,30,"สุกี้ตี๋น้อย Village Hub ประชาอุทิศ 90","https://maps.app.goo.gl/xBwxzb4M9bAMLZ729",13.6019195,100.5060478,Success
+209,31,"สุกี้ตี๋น้อย พระราม2","https://maps.app.goo.gl/rj9Qr4ukH6a5j7bv9",13.6641882,100.4405818,Success
+209,32,"สุกี้ตี๋น้อย The Sense ปิ่นเกล้า","https://maps.app.goo.gl/741951nRBJXuEXem8",13.7797903,100.4724256,Success
+209,33,"สุกี้ตี๋น้อย ซีคอนบางเเค","https://maps.app.goo.gl/3tuJkmQnB6AWXtSB9",13.7125027,100.4314177,Success
+209,34,"สุกี้ตี๋น้อย บิ๊กซี เพชรเกษม","https://maps.app.goo.gl/ZjYZHf6cwrW3JTbx8",13.7076159,100.3797554,Success
+209,35,"สุกี้ตี๋น้อย เพชรเกษม 69/1","https://maps.app.goo.gl/kzUzUeQ1XMYRx5Wk9",13.7072424,100.3679466,Success
+209,36,"สุกี้ตี๋น้อย The Paseo กาญจนาภิเษก","https://maps.app.goo.gl/AikPBn3eToCpfP817",13.7674936,100.4038841,Success
+209,37,"สุกี้ตี๋น้อย ธนบุรี มาร์เก็ต เพลส","https://maps.app.goo.gl/7aavdz9JXkUgQaLq6",13.7848599,100.3937729,Success
+209,38,"สุกี้ตี๋น้อย Metro Town กัลปพฤกษ์","https://maps.app.goo.gl/a4k4jubS5VzvedHH7",13.7095036,100.4510915,Success
+209,39,"สุกี้ตี๋น้อย สายไหม อเวนิว","https://maps.app.goo.gl/XB7N3DpxNZ5x57t16",13.9203475,100.6778994,Success
+209,40,"สุกี้ตี๋น้อย โลตัส คลอง 4","https://maps.app.goo.gl/JKR1X1jVyKRpBzzY9",13.9997429,100.678173,Success
